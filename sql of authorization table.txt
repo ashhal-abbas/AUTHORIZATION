@@ -1,0 +1,66 @@
+CREATE TABLE auth(
+    id int PRIMARY KEY AUTO_INCREMENT,
+name varchar(200),
+    email varchar(200),
+    pass varchar(200),
+role varchar(200)
+); 
+
+
+
+INSERT INTO auth(name, email, pass,role) VALUES ('ashhal','ashhal2410a01@aptechgdn.net','Welldon3','admin') 
+
+
+;
+
+
+CREATE TABLE malefasionproducts(
+id INT PRIMARY KEY AUTO_INCREMENT,
+    name varchar(20) NOT NULL,
+    description text,
+    price decimal(10,2) NOT NULL,
+    image varchar(200) NOT NULL,
+    category varchar(100),
+    label varchar(50),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+
+INSERT INTO malefasionproducts(name,description,price,image,category,label) VALUES
+('Piqué Biker Jacket', 'Luxury Essential Jacket', 67.24, 'img/product/product-1.jpg', 'jackets', 'new'),
+('Piqué Biker Jacket', 'Luxury Essential Jacket', 67.24, 'img/product/product-2.jpg', 'jackets', 'hot'),
+('Multi-pocket Chest Bag', 'Stylish chest bag with multiple compartments', 43.48, 'img/product/product-3.jpg', 'bags', 'sale'),
+('Diagonal Textured Cap', 'Fashionable textured cap with diagonal pattern', 60.90, 'img/product/product-4.jpg', 'accessories', 'hot'),
+('Lether Backpack', 'Premium leather backpack for daily use', 31.37, 'img/product/product-5.jpg', 'bags', 'new'),
+('Ankle Boots', 'Stylish ankle boots for all occasions', 98.49, 'img/product/product-6.jpg', 'shoes', 'sale'),
+('T-shirt Contrast Pocket', 'Casual t-shirt with contrast pocket design', 49.66, 'img/product/product-7.jpg', 'shirts', 'new'),
+('Basic Flowing Scarf', 'Lightweight flowing scarf for all seasons', 26.28, 'img/product/product-8.jpg', 'accessories', 'hot');
+
+
+
+
+CREATE TABLE Shop(
+Name varchar(100),
+price decimal(10,2),
+    img varchar(100)
+    
+);
+
+
+INSERT INTO shop(name,price,img) VALUES
+('Piqué Biker Jacket', 67.24, 'img/product/product-1.jpg'),
+('Piqué Biker Jacket',  67.24, 'img/product/product-2.jpg'),
+('Multi-pocket Chest Bag', 43.48, 'img/product/product-3.jpg'),
+('Diagonal Textured Cap',  60.90, 'img/product/product-4.jpg'),
+('Lether Backpack',  31.37, 'img/product/product-5.jpg'),
+('Ankle Boots',  98.49, 'img/product/product-6.jpg'),
+('T-shirt Contrast Pocket', 49.66, 'img/product/product-7.jpg'),
+('Basic Flowing Scarf', 26.28, 'img/product/product-8.jpg');
+
+
+CREATE TABLE contact(
+Name varchar(100),
+email varchar(100),
+message varchar(100)
+    
+);
